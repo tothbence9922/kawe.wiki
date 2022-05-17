@@ -1,14 +1,14 @@
 # Dipterv            
 - Cél: 60-75 oldal
 
-  ## 1. Introduction:
+  ## 1. Bevezetés:
   - 1-2 oldal
   - Tartalom:
     - A téma kontextusának bemutatása (k8s, microservice-ek, konténerek, elosztott rendszerek, nagy feladat a monitorozás + automatizálás)
     - A téma rövid bemutatása (monitorozó eszköz k8s környezetben)
     - A téma relevanciájának indoklása / motivációja (előbbiekből következik, pár mondatban...)
 
-  ## 2. Background:
+  ## 2. Technológiai háttér:
   - 20 oldal
   - Tartalom:
     - Technológiák
@@ -23,7 +23,7 @@
         - Prometheus
         - Grafana
 
-  ## 3. Planning: - TOP-DOWN
+  ## 3. Tervezés: - TOP-DOWN
   - 20 oldal
   - Tartalom:
     - Architektúra                                    > 5 oldal
@@ -41,7 +41,7 @@
         - Prometheus server                           > 2 oldal
           - Service-enként Gauge 
 
-  ## 4. Implementation: - BOTTOM-UP
+  ## 4. Implementáció: - BOTTOM-UP
   - 15 oldal
   - Tartalom:
     - Konténer, futtatókörnyezet kialakítása          > 3 oldal
@@ -58,14 +58,14 @@
         - Prometheus server                           > 2 oldal
           - Service-enként Gauge 
 
-  ## 5. Verification:
+  ## 5. Verifikáció:
   - 5 oldal
   - Tartalom:
     - Tesztelés
       - Üzleti logika tesztelése
       - ??? (Specifikációban megadott egyéb követelményekre vonatkozó tesztek?)
 
-  ## 6. Conclusion:
+  ## 6. Összegzés:
   - 1-2 oldal
   - Tartalom:
     - A projekt végső állapota, mire használható - röviden
