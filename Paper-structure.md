@@ -71,7 +71,7 @@
     - A projekt végső állapota, mire használható - röviden
     - Továbbfejlesztési lehetőségek
 
-# Feladatok
+# Diplomatervezés 1 Feladatok
 - [x] Kubernetes client-go kutatás és implementáció
 - [x] K8s API server kommunikáció
 - [x] Auto Target Discovery implementáció
