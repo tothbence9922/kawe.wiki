@@ -1,4 +1,4 @@
-# Dipterv            
+# Diplomaterv            
 - Cél: 60-75 oldal
 
   ## 1. Bevezetés:
