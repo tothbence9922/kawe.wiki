@@ -1,5 +1,5 @@
 # Diplomaterv            
-- Cél: 60-75 oldal
+- Cél: 65-75 oldal
 
   ## 1. Bevezetés
   - 1-2 oldal
@@ -9,7 +9,7 @@
     - A téma relevanciájának indoklása / motivációja (előbbiekből következik, pár mondatban...)
 
   ## 2. Technológiai háttér
-  - 20 oldal
+  - 18 oldal
   - Tartalom:
     - Technológiák
       - Golang                                        > 3 oldal
@@ -24,7 +24,7 @@
         - Grafana
 
   ## 3. Tervezés - TOP-DOWN
-  - 20 oldal
+  - 24 oldal
   - Tartalom:
     - Architektúra                                    > 5 oldal
     - Konténer, futtatókörnyezet kialakítása          > 3 oldal
@@ -42,7 +42,7 @@
           - Service-enként Gauge 
 
   ## 4. Implementáció - BOTTOM-UP
-  - 15 oldal
+  - 19 oldal
   - Tartalom:
     - Konténer, futtatókörnyezet kialakítása          > 3 oldal
     - CI/CD Pipeline kialakítása                      > 2 oldal
@@ -76,8 +76,41 @@
 - [x] K8s API server kommunikáció
 - [x] Auto Target Discovery implementáció
 - [x] Monitorozási konfiguráció fejlesztése
-- [ ] Monitorozási konfigurációs API fejlesztése
 - [x] Monitorozási metódusok fejlesztése -> db, % szabályok
 - [x] Query endpointok fejlesztése ( API )
+- [ ] Monitorozási konfigurációs API fejlesztése
 - [ ] HELM Chart létrehozása
 
+# Feladatkiírás pontjai - Diplomamunkában szerepelnie kell
+- [ ] Ismerje meg a Kubernetes alapvető felépítését és a feladat szempontjából releváns erőforrásait. Mutassa be, hogyan használhatóak ezen erőforrások a feladat megoldásához.
+  - [ ] Kubernetes felépítése
+  - [ ] Api Server
+  - [ ] RBAC
+    - [ ] ServiceAccount
+    - [ ] ClusterRole
+    - [ ] ClusterRoleBinding
+  - [ ] Deployment
+  - [ ] Service
+  - [ ] Ingress controller, rules
+- [ ] Tervezze meg a monitorozó alkalmazást és mutassa be a használt architektúrát, valamint a releváns technológiákat.
+  - [ ] Architektúra
+  - [ ] Technológiák
+    - [ ] Golang
+    - [ ] K8s client-go
+    - [ ] Prometheus
+    - [ ] Grafana
+- [ ] Implementálja az alkalmazást.
+- [ ] Valósítsa meg az aggregált elérhetőség és minimum X darab elérhetőség szabályrendszereket.
+  - [ ] Aggregált elérhetőség
+  - [ ] Minimum X darab elérhetőség
+- [ ] Tegye lehetővé a dinamikus konfigurálást a service-eken elhelyezett annotációk és a Kubernetes API segítségével.
+  - [ ] Periodicitás konfigurálása
+  - [ ] Vonatkozó szabály (min X, aggregált igen/nem) konfigurálása
+- [ ] Mutassa be a rendszer működését.
+  - [ ] Deployment
+  - [ ] Start configuration
+  - [ ] On-the-fly configuration
+  - [ ] Collecting data
+  - [ ] Publishing data
+    - [ ] Http
+    - [ ] Prometheus
