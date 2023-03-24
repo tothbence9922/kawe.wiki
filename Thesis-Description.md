@@ -1,0 +1,40 @@
+# Feladatkiírás pontjai - Diplomamunkában szerepelnie kell
+- [ ] Ismerje meg a Kubernetes alapvető felépítését és a feladat szempontjából releváns erőforrásait. Mutassa be, hogyan használhatóak ezen erőforrások a feladat megoldásához.
+  - [ ] Kubernetes felépítése
+    - [ ] Server
+    - [ ] VM
+    - [ ] Node(s)
+    - [ ] Cluster
+  - [ ] Api Server
+  - [ ] Kubectl 
+  - [ ] RBAC
+    - [ ] ServiceAccount
+    - [ ] ClusterRole
+    - [ ] ClusterRoleBinding
+  - [ ] Namespace
+  - [ ] Pod
+  - [ ] Deployment
+  - [ ] Service
+  - [ ] Ingress controller, rules
+- [ ] Tervezze meg a monitorozó alkalmazást és mutassa be a használt architektúrát, valamint a releváns technológiákat.
+  - [ ] Architektúra
+  - [ ] Technológiák
+    - [ ] Golang
+    - [ ] K8s client-go
+    - [ ] Prometheus
+    - [ ] Grafana
+- [ ] Implementálja az alkalmazást.
+- [ ] Valósítsa meg az aggregált elérhetőség és minimum X darab elérhetőség szabályrendszereket.
+  - [ ] Aggregált elérhetőség
+  - [ ] Minimum X darab elérhetőség
+- [ ] Tegye lehetővé a dinamikus konfigurálást a service-eken elhelyezett annotációk és a Kubernetes API segítségével.
+  - [ ] Periodicitás konfigurálása
+  - [ ] Vonatkozó szabály (min db || %) konfigurálása
+- [ ] Mutassa be a rendszer működését.
+  - [ ] Deployment - Kubectl 
+  - [ ] On-start configuration
+  - [ ] On-the-fly configuration
+  - [ ] Collecting data
+  - [ ] Publishing data
+    - [ ] Http
+    - [ ] Prometheus
